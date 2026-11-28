@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-28T11:21:46+00:00",
+  "updated_at": "2026-11-28T19:44:52+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      62
+      63
     ],
     [
       "Arifi Razzaq",
@@ -12,17 +12,17 @@
     ],
     [
       "root",
-      9
+      8
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      62
+      63
     ],
     [
       "docs/metrics/history.json",
-      62
+      63
     ],
     [
       "docs/README.md",
@@ -30,7 +30,7 @@
     ],
     [
       "data/menu-command-usage.json",
-      13
+      12
     ],
     [
       "docs/history/updates.jsonl",
@@ -49,10 +49,6 @@
       8
     ],
     [
-      "data/leveling.json",
-      7
-    ],
-    [
       "src/lib/energy-worker.js",
       7
     ],
@@ -69,6 +65,10 @@
       7
     ],
     [
+      "data/leveling.json",
+      6
+    ],
+    [
       "src/core/CommandHandler.js",
       6
     ],
@@ -81,11 +81,11 @@
       6
     ],
     [
-      "src/core/serializer.js",
-      6
+      "src/plugins/general/leveling.js",
+      5
     ],
     [
-      "src/plugins/general/leveling.js",
+      "src/core/serializer.js",
       5
     ],
     [
@@ -107,12 +107,12 @@
       8
     ],
     [
-      3,
+      9,
       8
     ],
     [
-      9,
-      8
+      14,
+      7
     ],
     [
       16,
