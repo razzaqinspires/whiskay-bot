@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-28T19:44:52+00:00",
+  "updated_at": "2026-11-29T06:35:43+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      63
+      65
     ],
     [
       "Arifi Razzaq",
@@ -12,25 +12,25 @@
     ],
     [
       "root",
-      8
+      6
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      63
+      65
     ],
     [
       "docs/metrics/history.json",
-      63
+      65
     ],
     [
       "docs/README.md",
-      15
+      14
     ],
     [
       "data/menu-command-usage.json",
-      12
+      11
     ],
     [
       "docs/history/updates.jsonl",
@@ -49,22 +49,6 @@
       8
     ],
     [
-      "src/lib/energy-worker.js",
-      7
-    ],
-    [
-      "src/lib/menu-settings.js",
-      7
-    ],
-    [
-      "src/plugins/general/menu.js",
-      7
-    ],
-    [
-      "src/plugins/general/setmenu.js",
-      7
-    ],
-    [
       "data/leveling.json",
       6
     ],
@@ -77,11 +61,23 @@
       6
     ],
     [
-      "src/plugins/owner/energy-system.js",
+      "src/lib/energy-worker.js",
       6
     ],
     [
-      "src/plugins/general/leveling.js",
+      "src/lib/menu-settings.js",
+      6
+    ],
+    [
+      "src/plugins/general/menu.js",
+      6
+    ],
+    [
+      "src/plugins/general/setmenu.js",
+      6
+    ],
+    [
+      "src/plugins/owner/energy-system.js",
       5
     ],
     [
@@ -94,6 +90,10 @@
     ],
     [
       "src/plugins/tools/youtube.js",
+      4
+    ],
+    [
+      "test/stage40-downloader-parity.test.js",
       4
     ]
   ],
@@ -111,11 +111,11 @@
       8
     ],
     [
-      14,
+      22,
       7
     ],
     [
-      16,
+      14,
       7
     ]
   ]
