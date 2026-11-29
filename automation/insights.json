@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29T11:30:25+00:00",
+  "updated_at": "2026-11-29T20:11:43+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      65
+      66
     ],
     [
       "Arifi Razzaq",
@@ -12,25 +12,25 @@
     ],
     [
       "root",
-      6
+      5
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      65
+      66
     ],
     [
       "docs/metrics/history.json",
-      65
+      66
     ],
     [
       "docs/README.md",
-      14
+      13
     ],
     [
       "data/menu-command-usage.json",
-      11
+      10
     ],
     [
       "docs/history/updates.jsonl",
@@ -53,31 +53,27 @@
       6
     ],
     [
-      "src/core/CommandHandler.js",
-      6
-    ],
-    [
       "src/handlers/message.js",
       6
     ],
     [
+      "src/core/CommandHandler.js",
+      5
+    ],
+    [
       "src/lib/energy-worker.js",
-      6
+      5
     ],
     [
       "src/lib/menu-settings.js",
-      6
+      5
     ],
     [
       "src/plugins/general/menu.js",
-      6
+      5
     ],
     [
       "src/plugins/general/setmenu.js",
-      6
-    ],
-    [
-      "src/plugins/owner/energy-system.js",
       5
     ],
     [
@@ -95,12 +91,20 @@
     [
       "test/stage40-downloader-parity.test.js",
       4
+    ],
+    [
+      "src/lib/security.js",
+      4
     ]
   ],
   "busy_utc_hours": [
     [
       8,
       9
+    ],
+    [
+      14,
+      8
     ],
     [
       1,
@@ -112,10 +116,6 @@
     ],
     [
       22,
-      7
-    ],
-    [
-      14,
       7
     ]
   ]
