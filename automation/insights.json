@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T01:31:52+00:00",
+  "updated_at": "2026-12-01T20:26:28+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      69
+      70
     ],
     [
       "Arifi Razzaq",
@@ -12,17 +12,17 @@
     ],
     [
       "root",
-      2
+      1
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      69
+      70
     ],
     [
       "docs/metrics/history.json",
-      69
+      70
     ],
     [
       "docs/README.md",
@@ -46,7 +46,7 @@
     ],
     [
       "src/core/Bot.js",
-      8
+      7
     ],
     [
       "data/leveling.json",
