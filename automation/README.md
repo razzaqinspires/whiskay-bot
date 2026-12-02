@@ -1,6 +1,6 @@
 # Whiskay Automation Status
 
-- Last run (UTC): 2026-12-01T20:26:28+00:00
+- Last run (UTC): 2026-12-02T01:45:27+00:00
 - Source: `main` @ `c09095ab078f` (read-only)
 - Schedule: every 6 hours; daily health audit at 03:00 UTC
 - Mode: normal
@@ -8,4 +8,4 @@
 - Latest findings: 0
 - Guardrail: bot commits are restricted to `automation/` on branch `automation`; main/develop/release branches are human-owned.
 
-See `reports/2026-12-01.json`, `insights.json`, `self-score.json`, `self-review.md`, and `incidents/` for details.
+See `reports/2026-12-02.json`, `insights.json`, `self-score.json`, `self-review.md`, and `incidents/` for details.
