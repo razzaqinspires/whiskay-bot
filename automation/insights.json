@@ -1,35 +1,31 @@
 {
-  "updated_at": "2026-12-04T07:38:41+00:00",
+  "updated_at": "2026-12-04T20:32:00+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      72
+      73
     ],
     [
       "Arifi Razzaq",
-      28
+      27
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      71
+      73
     ],
     [
       "docs/metrics/history.json",
-      71
+      73
     ],
     [
       "docs/README.md",
-      11
+      10
     ],
     [
       ".github/workflows/repo-update-history.yml",
-      9
-    ],
-    [
-      "docs/history/updates.jsonl",
       9
     ],
     [
@@ -37,23 +33,19 @@
       8
     ],
     [
+      "docs/history/updates.jsonl",
+      8
+    ],
+    [
       "data/menu-command-usage.json",
-      7
+      6
     ],
     [
       "data/leveling.json",
-      6
-    ],
-    [
-      "src/core/Bot.js",
-      6
-    ],
-    [
-      "src/core/CommandHandler.js",
       5
     ],
     [
-      "src/handlers/message.js",
+      "src/core/Bot.js",
       5
     ],
     [
@@ -65,11 +57,15 @@
       4
     ],
     [
-      "src/lib/energy-worker.js",
+      "src/core/CommandHandler.js",
       4
     ],
     [
-      "src/lib/security.js",
+      "src/handlers/message.js",
+      4
+    ],
+    [
+      "src/lib/energy-worker.js",
       4
     ],
     [
@@ -85,18 +81,22 @@
       4
     ],
     [
-      "src/core/serializer.js",
-      4
+      "src/plugins/general/group-tools.js",
+      3
     ],
     [
-      "src/plugins/general/group-tools.js",
+      "src/services/mediaDownloader.js",
+      3
+    ],
+    [
+      "src/lib/app-database.js",
       3
     ]
   ],
   "busy_utc_hours": [
     [
       9,
-      9
+      10
     ],
     [
       8,
