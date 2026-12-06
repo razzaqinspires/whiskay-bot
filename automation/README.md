@@ -1,7 +1,7 @@
 # Whiskay Automation Status
 
-- Last run (UTC): 2026-12-06T11:24:11+00:00
-- Source: `main` @ `ce8a2b15885a` (read-only)
+- Last run (UTC): 2026-12-06T20:07:39+00:00
+- Source: `main` @ `47c11a645669` (read-only)
 - Schedule: every 6 hours; daily health audit at 03:00 UTC
 - Mode: normal
 - Self-score: 97/100 (completeness 100, accuracy 100, uptime proxy 90)
