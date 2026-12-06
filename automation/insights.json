@@ -1,31 +1,27 @@
 {
-  "updated_at": "2026-12-05T20:07:14+00:00",
+  "updated_at": "2026-12-06T06:43:29+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      73
+      75
     ],
     [
       "Arifi Razzaq",
-      27
+      25
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      73
+      74
     ],
     [
       "docs/metrics/history.json",
-      73
+      74
     ],
     [
       "docs/README.md",
-      10
-    ],
-    [
-      ".github/workflows/repo-update-history.yml",
       9
     ],
     [
@@ -33,8 +29,12 @@
       8
     ],
     [
-      "docs/history/updates.jsonl",
+      ".github/workflows/repo-update-history.yml",
       8
+    ],
+    [
+      "docs/history/updates.jsonl",
+      7
     ],
     [
       "data/menu-command-usage.json",
@@ -42,10 +42,6 @@
     ],
     [
       "data/leveling.json",
-      5
-    ],
-    [
-      "src/core/Bot.js",
       5
     ],
     [
@@ -57,40 +53,44 @@
       4
     ],
     [
-      "src/core/CommandHandler.js",
-      4
+      "src/core/Bot.js",
+      3
     ],
     [
-      "src/handlers/message.js",
-      4
+      "src/core/CommandHandler.js",
+      3
     ],
     [
       "src/lib/energy-worker.js",
-      4
+      3
     ],
     [
       "src/lib/menu-settings.js",
-      4
+      3
     ],
     [
       "src/plugins/general/menu.js",
-      4
+      3
     ],
     [
       "src/plugins/general/setmenu.js",
-      4
+      3
+    ],
+    [
+      "src/plugins/owner/energy-system.js",
+      3
+    ],
+    [
+      "docs/stages/STAGE-36-SOURCE-AUDIT.md",
+      2
     ],
     [
       "src/plugins/general/group-tools.js",
-      3
+      2
     ],
     [
       "src/services/mediaDownloader.js",
-      3
-    ],
-    [
-      "src/lib/app-database.js",
-      3
+      2
     ]
   ],
   "busy_utc_hours": [
@@ -99,16 +99,16 @@
       10
     ],
     [
+      4,
+      9
+    ],
+    [
       14,
       9
     ],
     [
       8,
       9
-    ],
-    [
-      4,
-      8
     ],
     [
       22,
