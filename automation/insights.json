@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11T19:00:13+00:00",
+  "updated_at": "2026-12-12T05:32:00+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      77
+      78
     ],
     [
       "Arifi Razzaq",
-      23
+      22
     ]
   ],
   "frequently_changed_files": [
@@ -41,15 +41,15 @@
       5
     ],
     [
-      "docs/history/updates.jsonl",
-      5
-    ],
-    [
       "src/plugins/tools/youtube.js",
       4
     ],
     [
       "test/stage40-downloader-parity.test.js",
+      4
+    ],
+    [
+      "docs/history/updates.jsonl",
       4
     ],
     [
@@ -111,8 +111,8 @@
       9
     ],
     [
-      23,
-      7
+      22,
+      8
     ]
   ]
 }
