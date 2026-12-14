@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-13T17:00:33+00:00",
+  "updated_at": "2026-12-14T07:31:39+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      80
+      81
     ],
     [
       "Arifi Razzaq",
-      20
+      19
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      80
+      81
     ],
     [
       "docs/metrics/history.json",
-      80
+      81
     ],
     [
       ".github/workflows/github-metrics.yml",
@@ -30,14 +30,10 @@
     ],
     [
       "docs/README.md",
-      7
+      6
     ],
     [
       "data/leveling.json",
-      5
-    ],
-    [
-      "data/menu-command-usage.json",
       4
     ],
     [
@@ -49,7 +45,7 @@
       4
     ],
     [
-      "src/core/Bot.js",
+      "data/menu-command-usage.json",
       3
     ],
     [
@@ -57,7 +53,7 @@
       3
     ],
     [
-      "docs/stages/STAGE-36-SOURCE-AUDIT.md",
+      "src/core/Bot.js",
       2
     ],
     [
@@ -89,8 +85,12 @@
       2
     ],
     [
-      "docs/stages/STAGE-38-OWNER-PARITY-AUDIT.md",
-      2
+      "docs/EXPERIMENTAL-BELL-PARITY-AUDIT.md",
+      1
+    ],
+    [
+      "docs/stages/STAGE-36-SOURCE-AUDIT.md",
+      1
     ]
   ],
   "busy_utc_hours": [
