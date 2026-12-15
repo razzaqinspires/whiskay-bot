@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:32:33+00:00",
+  "updated_at": "2026-12-15T09:49:32+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
@@ -14,11 +14,11 @@
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      81
+      82
     ],
     [
       "docs/metrics/history.json",
-      81
+      82
     ],
     [
       ".github/workflows/github-metrics.yml",
@@ -41,15 +41,15 @@
       4
     ],
     [
-      "docs/history/updates.jsonl",
-      4
-    ],
-    [
       "data/menu-command-usage.json",
       3
     ],
     [
       "src/plugins/tools/youtube.js",
+      3
+    ],
+    [
+      "docs/history/updates.jsonl",
       3
     ],
     [
@@ -111,7 +111,7 @@
       9
     ],
     [
-      22,
+      23,
       8
     ]
   ]
