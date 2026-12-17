@@ -1,87 +1,51 @@
 {
-  "updated_at": "2026-12-17T12:40:24+00:00",
+  "updated_at": "2026-12-17T21:54:23+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      86
+      87
     ],
     [
       "Arifi Razzaq",
-      14
+      13
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      87
+      89
     ],
     [
       "docs/metrics/history.json",
-      87
+      89
     ],
     [
       ".github/workflows/github-metrics.yml",
-      7
-    ],
-    [
-      ".github/workflows/repo-update-history.yml",
-      7
-    ],
-    [
-      "docs/README.md",
       6
     ],
     [
-      "data/leveling.json",
-      4
+      ".github/workflows/repo-update-history.yml",
+      6
     ],
     [
-      "test/stage40-downloader-parity.test.js",
-      4
+      "docs/README.md",
+      5
+    ],
+    [
+      "data/leveling.json",
+      3
     ],
     [
       "data/menu-command-usage.json",
       3
     ],
     [
+      "test/stage40-downloader-parity.test.js",
+      3
+    ],
+    [
       "src/plugins/tools/youtube.js",
-      3
-    ],
-    [
-      "docs/history/updates.jsonl",
-      3
-    ],
-    [
-      "src/core/Bot.js",
-      2
-    ],
-    [
-      "src/plugins/general/group-tools.js",
-      2
-    ],
-    [
-      "src/services/mediaDownloader.js",
-      2
-    ],
-    [
-      "src/plugins/media/mediafire-dl.js",
-      2
-    ],
-    [
-      "src/plugins/media/pinterest-dl.js",
-      2
-    ],
-    [
-      "src/plugins/media/rednote-dl.js",
-      2
-    ],
-    [
-      "src/plugins/media/spotify-dl.js",
-      2
-    ],
-    [
-      "src/plugins/media/youtube-dl.js",
       2
     ],
     [
@@ -90,6 +54,42 @@
     ],
     [
       "docs/stages/STAGE-36-SOURCE-AUDIT.md",
+      1
+    ],
+    [
+      "docs/stages/STAGE-41-ITERATION-1.md",
+      1
+    ],
+    [
+      "docs/stages/STAGE-41-ITERATION-2.md",
+      1
+    ],
+    [
+      "docs/stages/STAGE-41-ITERATION-3.md",
+      1
+    ],
+    [
+      "docs/stages/STAGE-41-ITERATION-4.md",
+      1
+    ],
+    [
+      "docs/stages/TEST-REPORT-STAGE-41-ITERATION-1.md",
+      1
+    ],
+    [
+      "docs/stages/TEST-REPORT-STAGE-41-ITERATION-2.md",
+      1
+    ],
+    [
+      "docs/stages/TEST-REPORT-STAGE-41-ITERATION-3.md",
+      1
+    ],
+    [
+      "docs/stages/TEST-REPORT-STAGE-41-ITERATION-4.md",
+      1
+    ],
+    [
+      "src/assets/quiz/clock.png",
       1
     ]
   ],
