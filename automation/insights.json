@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-17T21:54:23+00:00",
+  "updated_at": "2026-12-18T04:42:05+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      87
+      88
     ],
     [
       "Arifi Razzaq",
-      13
+      12
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      89
+      90
     ],
     [
       "docs/metrics/history.json",
-      89
+      90
     ],
     [
       ".github/workflows/github-metrics.yml",
@@ -30,7 +30,7 @@
     ],
     [
       "docs/README.md",
-      5
+      4
     ],
     [
       "data/leveling.json",
@@ -42,10 +42,6 @@
     ],
     [
       "test/stage40-downloader-parity.test.js",
-      3
-    ],
-    [
-      "src/plugins/tools/youtube.js",
       2
     ],
     [
@@ -90,6 +86,10 @@
     ],
     [
       "src/assets/quiz/clock.png",
+      1
+    ],
+    [
+      "src/assets/quiz/heart.png",
       1
     ]
   ],
