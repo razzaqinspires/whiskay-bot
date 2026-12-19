@@ -1,47 +1,43 @@
 {
-  "updated_at": "2026-12-19T11:42:36+00:00",
+  "updated_at": "2026-12-19T16:46:22+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      93
+      94
     ],
     [
       "Arifi Razzaq",
-      7
+      6
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      95
+      96
     ],
     [
       "docs/metrics/history.json",
-      95
+      96
     ],
     [
       ".github/workflows/github-metrics.yml",
-      5
-    ],
-    [
-      ".github/workflows/repo-update-history.yml",
-      5
-    ],
-    [
-      "docs/README.md",
       4
     ],
     [
-      "data/leveling.json",
+      ".github/workflows/repo-update-history.yml",
+      4
+    ],
+    [
+      "docs/README.md",
       3
+    ],
+    [
+      "data/leveling.json",
+      2
     ],
     [
       "data/menu-command-usage.json",
-      3
-    ],
-    [
-      "test/stage40-downloader-parity.test.js",
       2
     ],
     [
@@ -90,6 +86,10 @@
     ],
     [
       "src/assets/quiz/heart.png",
+      1
+    ],
+    [
+      "src/core/Bot.js",
       1
     ]
   ],
