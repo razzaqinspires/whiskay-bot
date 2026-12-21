@@ -1,32 +1,24 @@
 {
-  "updated_at": "2026-12-20T21:17:49+00:00",
+  "updated_at": "2026-12-21T04:49:21+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      97
+      98
     ],
     [
       "Arifi Razzaq",
-      3
+      2
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      98
+      99
     ],
     [
       "docs/metrics/history.json",
-      98
-    ],
-    [
-      ".github/workflows/github-metrics.yml",
-      2
-    ],
-    [
-      ".github/workflows/repo-update-history.yml",
-      2
+      99
     ],
     [
       "data/menu-command-usage.json",
@@ -35,6 +27,14 @@
     [
       "docs/README.md",
       2
+    ],
+    [
+      ".github/workflows/github-metrics.yml",
+      1
+    ],
+    [
+      ".github/workflows/repo-update-history.yml",
+      1
     ],
     [
       "data/leveling.json",
