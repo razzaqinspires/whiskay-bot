@@ -1,32 +1,24 @@
 {
-  "updated_at": "2026-12-21T10:05:16+00:00",
+  "updated_at": "2026-12-21T14:40:17+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      98
+      99
     ],
     [
       "Arifi Razzaq",
-      2
+      1
     ]
   ],
   "frequently_changed_files": [
     [
       "docs/metrics/github-metrics.json",
-      99
+      100
     ],
     [
       "docs/metrics/history.json",
-      99
-    ],
-    [
-      "data/menu-command-usage.json",
-      2
-    ],
-    [
-      "docs/README.md",
-      2
+      100
     ],
     [
       ".github/workflows/github-metrics.yml",
@@ -41,7 +33,15 @@
       1
     ],
     [
+      "data/menu-command-usage.json",
+      1
+    ],
+    [
       "docs/EXPERIMENTAL-BELL-PARITY-AUDIT.md",
+      1
+    ],
+    [
+      "docs/README.md",
       1
     ],
     [
