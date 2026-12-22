@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-21T14:40:17+00:00",
+  "updated_at": "2026-12-22T00:13:58+00:00",
   "sampled_commits": 100,
   "active_authors": [
     [
       "github-actions[bot]",
-      99
-    ],
-    [
-      "Arifi Razzaq",
-      1
+      100
     ]
   ],
   "frequently_changed_files": [
@@ -19,78 +15,6 @@
     [
       "docs/metrics/history.json",
       100
-    ],
-    [
-      ".github/workflows/github-metrics.yml",
-      1
-    ],
-    [
-      ".github/workflows/repo-update-history.yml",
-      1
-    ],
-    [
-      "data/leveling.json",
-      1
-    ],
-    [
-      "data/menu-command-usage.json",
-      1
-    ],
-    [
-      "docs/EXPERIMENTAL-BELL-PARITY-AUDIT.md",
-      1
-    ],
-    [
-      "docs/README.md",
-      1
-    ],
-    [
-      "docs/stages/STAGE-36-SOURCE-AUDIT.md",
-      1
-    ],
-    [
-      "docs/stages/STAGE-41-ITERATION-1.md",
-      1
-    ],
-    [
-      "docs/stages/STAGE-41-ITERATION-2.md",
-      1
-    ],
-    [
-      "docs/stages/STAGE-41-ITERATION-3.md",
-      1
-    ],
-    [
-      "docs/stages/STAGE-41-ITERATION-4.md",
-      1
-    ],
-    [
-      "docs/stages/TEST-REPORT-STAGE-41-ITERATION-1.md",
-      1
-    ],
-    [
-      "docs/stages/TEST-REPORT-STAGE-41-ITERATION-2.md",
-      1
-    ],
-    [
-      "docs/stages/TEST-REPORT-STAGE-41-ITERATION-3.md",
-      1
-    ],
-    [
-      "docs/stages/TEST-REPORT-STAGE-41-ITERATION-4.md",
-      1
-    ],
-    [
-      "src/assets/quiz/clock.png",
-      1
-    ],
-    [
-      "src/assets/quiz/heart.png",
-      1
-    ],
-    [
-      "src/core/Bot.js",
-      1
     ]
   ],
   "busy_utc_hours": [
@@ -103,11 +27,11 @@
       10
     ],
     [
-      3,
-      8
+      23,
+      9
     ],
     [
-      23,
+      3,
       8
     ],
     [
